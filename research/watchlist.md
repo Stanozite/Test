@@ -157,6 +157,14 @@ Firms, labs, and authors whose output is worth following. Grow this list over ti
 | Ed deHaan / Allen H. Huang | Authors | Tabular foundation models (TabFM) for financial/accounting prediction; synthetic-pretraining as a leakage-safe baseline beating trees + fine-tuned LLMs (added 2026-11-14) |
 | Carlos Baquero / Raquel Menezes | Authors | Pre-registered identifiability testing of BTC power-law / long-run trend claims — "deceleration without identification", Gompertz-vs-power-law indistinguishable, reversion-to-trend undecidable; the 2026-11-14 powerlaw_trend backtest anchor (added 2026-11-14) |
 | Brian Sing Fan Chan / Jennifer So Kuen Chan | Authors | Forecast-supervised learned realized measures (Neural RM) — intraday-aggregation weights learned from the forecast objective, classical RM as the uniform-weight special case (added 2026-11-14) |
+| Henry Zhang | Author | Honest-evaluation thread's most prolific practitioner — bounded agentic research loops + pre-registered literature audits (91-LLM-trading-paper evidence audit, six-line reporting minimum) (added 2026-12-20) |
+| Yuki Oda / Kiyoshi Izumi (Univ. of Tokyo) | Authors/lab | LLM-backtest leakage diagnostics — "datable masked news": apparent text-forecast skill is latent publication-date identification; report accuracy split by correct-dating (added 2026-12-20) |
+| Yifei Chen / Bryan Kelly / Dacheng Xiu | Authors | LLM economic embeddings for expected returns (OSE flexible vs RIE interpretable); foundational empirical asset pricing (added 2026-12-20) |
+| Sai Niranjan Ramachandran | Author | Endogenous rough volatility from algorithmic market making — desks as async SGD → Dean–Kawasaki SPDE, heterogeneous lookbacks → power-law order-flow memory (added 2026-12-20) |
+| Ursina Sanderink | Author | Detectability bounds for reliability architecture — per-prediction uncertainty cannot detect regimes under concept shift; Y-conditioning RankIC CUSUM alternative (added 2026-12-20) |
+| W.K. Khoong | Author | Physics-inspired OHLCV signal family (candle acceleration, critical slowing, spin consensus, volume propulsion); the 2026-12-20 `candle_accel` backtest anchor; honest drawdown-trade-off-not-outperformance framing (added 2026-12-20) |
+| Álvaro Cartea / Leandro Sánchez-Betancourt (Oxford) | Authors | Informed-trading / signal-leakage market-making equilibria — a market maker may rationally decline her own signal (added 2026-12-20) |
+| Ke Wang / Yangyang Liang (PEG-Bench); Jimmy Chan / Kevin Lee (QuantCortex) | Authors | Backtest-audit harnesses — predictive-ranking-vs-post-cost benchmark; evaluation-contract + executable-check accounting audit (added 2026-12-20) |
 | _add your own…_ | | |
 
 ---
