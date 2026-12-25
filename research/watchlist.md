@@ -165,6 +165,14 @@ Firms, labs, and authors whose output is worth following. Grow this list over ti
 | W.K. Khoong | Author | Physics-inspired OHLCV signal family (candle acceleration, critical slowing, spin consensus, volume propulsion); the 2026-12-20 `candle_accel` backtest anchor; honest drawdown-trade-off-not-outperformance framing (added 2026-12-20) |
 | Álvaro Cartea / Leandro Sánchez-Betancourt (Oxford) | Authors | Informed-trading / signal-leakage market-making equilibria — a market maker may rationally decline her own signal (added 2026-12-20) |
 | Ke Wang / Yangyang Liang (PEG-Bench); Jimmy Chan / Kevin Lee (QuantCortex) | Authors | Backtest-audit harnesses — predictive-ranking-vs-post-cost benchmark; evaluation-contract + executable-check accounting audit (added 2026-12-20) |
+| Baojun Dou / Shakeel Gavioli-Akilagun / Sudhir Tiwari / Qiwei Yao (LSE) | Authors | Change-point pairs trading — online detection of the strong↔weak mean-reversion switch in a cointegrated spread, minimax detection delay; the 2026-12-25 `cp_pairs` backtest anchor (added 2026-12-25) |
+| Nick Firoozye / Philip Treleaven (UCL) | Authors | Queue-position estimation from L2 order books via formally-verified L3 (DAgger) supervision; the Verified Market Simulator (Rocq/OCaml) (added 2026-12-25) |
+| Pierpaolo Armilio / Luciano Campi | Authors | Kyle-Back mean-field microstructure with a large population of insiders — Kalman-Bucy → 2D ODE, linear-Volterra pricing rule, ε_N-Nash (with tracked Çetin) (added 2026-12-25) |
+| Antoine Jacquier / Lukas Gonon (Imperial) | Authors | Neural de-Americanisation — generative-prior one-pass American→pseudo-European implied-vol extraction (Horvath/Buehler-adjacent deep-vol lineage) (added 2026-12-25) |
+| Michele Azzone / Jean-Baptiste Moulierac / Gabriele Sbaiz | Authors | Additive-mixture (NIG/CGMY) fast joint SPX/VIX option calibration — closed-form, day-stable, 10× faster than quintic-OU (added 2026-12-25) |
+| Abdullah Karasan / Gerhard-Wilhelm Weber | Authors | Distance-to-Drift first-passage boundary monitoring — volatility-scaled crossing probability with adaptive rolling-quantile boundaries (added 2026-12-25) |
+| Tenghan Zhong | Author | Anchored option hedging with factor-neutral trust-gated updates (FNUG, ICAIF'26); shared-input heavy-tail model-selection theory (added 2026-12-25) |
+| Sparsh Sumani / Shreya Jain / Divya Agrawal / Paridhi Ramtani | Authors | APS multi-resolution neural + linear cross-sectional price-path signals beyond momentum (US large-caps) (added 2026-12-25) |
 | _add your own…_ | | |
 
 ---
